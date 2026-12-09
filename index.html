@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>불판한판 | 오늘은 삼겹살</title>
+  <style>
+    :root { --ink:#241a16; --cream:#fff8ed; --orange:#e65d2e; --muted:#756a60; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--cream); font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:20px 8%; background:#fffdf8; }
+    .logo { font-size:1.35rem; font-weight:900; } .logo span { color:var(--orange); }
+    nav a { color:var(--ink); text-decoration:none; margin-left:24px; font-weight:700; font-size:.95rem; }
+    .hero { min-height:500px; display:grid; place-items:center; text-align:center; padding:64px 20px; color:white;
+      background:linear-gradient(90deg,rgba(35,20,12,.72),rgba(35,20,12,.25)), url('https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1800&q=85') center/cover; }
+    .hero small { color:#ffd0a3; letter-spacing:.2em; font-weight:800; }
+    h1 { margin:14px 0; font-size:clamp(2.5rem,7vw,5rem); line-height:1.12; }
+    .hero p { font-size:1.1rem; color:#fff4e6; }
+    .button { display:inline-block; margin-top:16px; padding:14px 24px; border-radius:999px; color:white; background:var(--orange); text-decoration:none; font-weight:800; }
+    section { padding:76px 8%; }
+    .intro { max-width:760px; margin:auto; text-align:center; }
+    h2 { margin:0 0 14px; font-size:2rem; } .intro p { color:var(--muted); line-height:1.8; }
+    .menu { background:#fffdf8; text-align:center; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; max-width:1000px; margin:30px auto 0; }
+    .card { padding:26px 20px; border:1px solid #f0e5d6; border-radius:18px; background:white; }
+    .emoji { font-size:2rem; } .card h3 { margin:10px 0 6px; } .price { color:var(--orange); font-weight:900; }
+    .info { display:grid; grid-template-columns:1fr 1fr; gap:32px; max-width:900px; margin:auto; }
+    .info p { color:var(--muted); line-height:1.9; }
+    footer { padding:24px; text-align:center; color:#d8c9b8; background:#241a16; font-size:.9rem; }
+    @media(max-width:650px) { header { padding:16px 5%; } nav a { margin-left:12px; font-size:.85rem; } .hero { min-height:430px; } section { padding:58px 6%; } .cards,.info { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">불판<span>한판</span></div>
+    <nav><a href="#menu">메뉴</a><a href="#info">오시는 길</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div><small>오늘 저녁, 제대로 굽자</small><h1>육즙 가득<br>삼겹살 한판</h1><p>두툼한 고기와 따뜻한 정, 불판한판에서 만나요.</p><a class="button" href="tel:02-1234-5678">전화 예약하기</a></div>
+    </section>
+    <section class="intro">
+      <h2>좋은 고기는 정직하게</h2>
+      <p>매일 신선하게 준비한 국내산 돼지고기를 참숯 불판에 구워 드립니다.<br>정성껏 차린 밑반찬과 함께 편안한 한 끼를 즐겨보세요.</p>
+    </section>
+    <section class="menu" id="menu">
+      <h2>불판한판 인기 메뉴</h2>
+      <div class="cards">
+        <article class="card"><div class="emoji">🥩</div><h3>숙성 삼겹살</h3><p>두툼하고 고소한 대표 메뉴</p><div class="price">180g · 16,000원</div></article>
+        <article class="card"><div class="emoji">🔥</div><h3>꽃목살</h3><p>담백한 풍미와 부드러운 식감</p><div class="price">180g · 16,000원</div></article>
+        <article class="card"><div class="emoji">🍲</div><h3>김치찌개</h3><p>고기와 잘 어울리는 칼칼한 맛</p><div class="price">8,000원</div></article>
+      </div>
+    </section>
+    <section id="info">
+      <div class="info">
+        <div><h2>편하게 들러주세요</h2><p>📍 서울시 맛있는구 고기길 12<br>🕒 매일 16:00–23:00 (라스트오더 22:00)<br>☎ 02-1234-5678</p></div>
+        <div><h2>단체 모임 환영</h2><p>넉넉한 테이블과 따뜻한 분위기로<br>가족 외식, 회식 모두 편하게 즐기실 수 있어요.</p><a class="button" href="tel:02-1234-5678">지금 전화하기</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>불판한판 · 오늘도 맛있게 굽겠습니다.</footer>
+</body>
+</html>
